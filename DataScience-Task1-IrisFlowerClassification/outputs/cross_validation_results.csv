@@ -1,0 +1,4 @@
+Model,CV mean accuracy,CV std,Fold scores
+Logistic Regression,0.953,0.045,"[1.0, 0.967, 0.9, 1.0, 0.9]"
+K-Nearest Neighbors,0.973,0.025,"[1.0, 0.967, 0.933, 1.0, 0.967]"
+Decision Tree,0.96,0.025,"[0.967, 0.967, 0.933, 1.0, 0.933]"
