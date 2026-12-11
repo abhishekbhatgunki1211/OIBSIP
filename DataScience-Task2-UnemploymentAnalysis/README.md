@@ -14,11 +14,11 @@ How did unemployment differ across Indian regions and months, and how did it cha
 - Compare pre-COVID and post-COVID periods.
 
 ## Dataset
-- **Source:** Kaggle dataset "Unemployment in India" - [dataset link]. Licence: [licence shown on Kaggle].
+- **Source:** Kaggle dataset "Unemployment in India" - https://www.kaggle.com/datasets/gokulrajkmv/unemployment-in-india/data. Licence: .
 - **File 1** `Unemployment in India.csv`: May 2019 to June 2020, with separate urban and rural rows for 28 states.
 - **File 2** `Unemployment_Rate_upto_11_2020.csv`: January to October 2020, one row per state per month (27 states), with a zone column.
 - **Columns used:** state, date, estimated unemployment rate (%), estimated employed (a headcount, not a rate), estimated labour participation rate (%), and zone (File 2 only).
-- Raw files are kept unchanged in `data/raw/`. Cleaned and combined data is in `data/processed/`.
+- The raw files are **not included in this repository**. Download them from the Kaggle page above and save them, with their original names, in `data/raw/`. The cleaned and combined data used for the analysis is included in `data/processed/`.
 
 ## Technologies Used
 Python 3.12, Pandas 2.2.3, NumPy, Matplotlib, Seaborn, Jupyter Notebook.
@@ -27,8 +27,7 @@ Python 3.12, Pandas 2.2.3, NumPy, Matplotlib, Seaborn, Jupyter Notebook.
 ```
 DataScience-Task2-UnemploymentAnalysis/
 ├── data/
-│   ├── raw/                (2 original CSV files)
-│   └── processed/          (3 cleaned CSV files)
+│   ├── raw/                (not tracked: download from Kaggle, see Dataset)│   └── processed/          (3 cleaned CSV files)
 ├── notebooks/
 │   └── 02_unemployment_analysis.ipynb
 ├── outputs/
@@ -47,7 +46,7 @@ pip install -r requirements.txt
 The project was developed with pandas 2.2.3.
 
 ## How to Run
-1. Download the dataset from Kaggle and place the two CSV files in `data/raw/` [only needed if the raw files are not in the repository].
+1. Download **Unemployment in India** from Kaggle and place `Unemployment in India.csv` and `Unemployment_Rate_upto_11_2020.csv` in `data/raw/` (create the folder if needed).
 2. Open `notebooks/02_unemployment_analysis.ipynb` in VS Code or Jupyter and select the `.venv` kernel.
 3. Choose **Run All**. Charts and processed files are saved automatically.
 
