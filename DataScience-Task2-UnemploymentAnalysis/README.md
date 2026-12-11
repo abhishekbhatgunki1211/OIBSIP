@@ -14,12 +14,16 @@ How did unemployment differ across Indian regions and months, and how did it cha
 - Compare pre-COVID and post-COVID periods.
 
 ## Dataset
-- **Source:** Kaggle dataset "Unemployment in India" - https://www.kaggle.com/datasets/gokulrajkmv/unemployment-in-india/data. Licence: .
+- **Source:** Kaggle dataset "Unemployment in India" - https://www.kaggle.com/datasets/gokulrajkmv/unemployment-in-india/data. Licence: Other (specified in description); the description states no usage terms, so the raw files are not redistributed here.
 - **File 1** `Unemployment in India.csv`: May 2019 to June 2020, with separate urban and rural rows for 28 states.
 - **File 2** `Unemployment_Rate_upto_11_2020.csv`: January to October 2020, one row per state per month (27 states), with a zone column.
 - **Columns used:** state, date, estimated unemployment rate (%), estimated employed (a headcount, not a rate), estimated labour participation rate (%), and zone (File 2 only).
 - The raw files are **not included in this repository**. Download them from the Kaggle page above and save them, with their original names, in `data/raw/`. The cleaned and combined data used for the analysis is included in `data/processed/`.
 
+## Data Source and Credit
+- The data was originally collected by the **Centre for Monitoring Indian Economy (CMIE)**: https://unemploymentinindia.cmie.com/ . The Kaggle dataset used here is a re-upload; its description names CMIE as the source.
+- The Kaggle description states no usage terms, so the raw files are **not** redistributed in this repository. Download them from Kaggle.
+- **Documentation note:** the Kaggle description says `Estimated Employed` is a percentage, but the values (for example 11,999,139) are headcounts, so they are treated as the number of employed people in this project.
 ## Technologies Used
 Python 3.12, Pandas 2.2.3, NumPy, Matplotlib, Seaborn, Jupyter Notebook.
 
@@ -27,7 +31,8 @@ Python 3.12, Pandas 2.2.3, NumPy, Matplotlib, Seaborn, Jupyter Notebook.
 ```
 DataScience-Task2-UnemploymentAnalysis/
 ├── data/
-│   ├── raw/                (not tracked: download from Kaggle, see Dataset)│   └── processed/          (3 cleaned CSV files)
+│   ├── raw/                (not tracked: download from Kaggle, see Dataset)
+│   └── processed/          (3 cleaned CSV files)
 ├── notebooks/
 │   └── 02_unemployment_analysis.ipynb
 ├── outputs/
